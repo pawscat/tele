@@ -1,0 +1,22 @@
+{
+  "name": "anonymous-chat-telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram anonymous chat bot with report moderation and SQLite persistence",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check bot.js && node --check reportBot.js && node --check database.js && node --check index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "anonymous-chat",
+    "sqlite",
+    "moderation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
